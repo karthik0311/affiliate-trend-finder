@@ -1,0 +1,1 @@
+# affiliate-trend-finder
